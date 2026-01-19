@@ -1,0 +1,5 @@
+.env
+conversation_store.jsonl
+__pycache__/
+*.pyc
+.DS_Store
